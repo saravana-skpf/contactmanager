@@ -1,0 +1,14 @@
+@@ -0,0 +1,13 @@
+# Node modules
+node_modules/
+contact-manager/node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# VS Code settings
+.vscode/
